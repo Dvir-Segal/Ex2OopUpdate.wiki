@@ -11,3 +11,6 @@ You can take upon a challgenge-
 Make 'em smarter.
 try to improve the code we wrote, 
 to make the agents catch more pokemons, have nore points, in less time.
+
+Our strategy:
+![our_strategy](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/main_strategy.PNG)
