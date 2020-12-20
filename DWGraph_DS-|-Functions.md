@@ -56,6 +56,9 @@ We resemble it with:
 ## EdgeData CLASS
 ![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/Edge%20Data.PNG)
 
+## Game_Service inteface
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/game_service.PNG)
+
 ## edge_location interface
 ![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/edge_location.PNG)
 
