@@ -2,7 +2,7 @@ B.S.D
 
 Welcome to the Ex2OOP wiki!
 
-#OPEN SOURCE
+## OPEN SOURCE
 
 # Catch 'Em All! catch pokemons ' AUTOMATED GAME' / Weighted and Directed Graph Model - 12/2020 
 
