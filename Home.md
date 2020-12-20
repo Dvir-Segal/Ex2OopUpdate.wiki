@@ -22,20 +22,22 @@ Every Agent has a speed of its own- which effect how many pokemons he'll be able
 
 #Welcome! Let the fun begin!
 
-![WelcomeScreen](https://github.com/shaCode256/ex2_Oop/blob/main/Capture.PNG)
+![WelcomeScreen](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/WelcomeScreen.PNG)
 
 ## Let's take a brief look inside-
 
+## Level 17!
+
+![level17](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level17.PNG)
+
+
 ## Level 14!
 
-!Running Tests2:
-![Running Tests2](https://github.com/shaCode256/ex1/blob/main/readMePictures/RunTheTests2.png)
+![level_14](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level14.PNG)
 
-## Level 12!
-![GraphAlgo(rithms)](https://github.com/shaCode256/ex1/blob/main/readMePictures/Graph_Algo.png)
 
-The HashMap of the graph strcture:
-![HashMap- Graph structure](https://github.com/shaCode256/ex1/blob/main/readMePictures/HashMap%20graph%20structure.png)
+## Level 8!
+![level_8](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level8.PNG)
 
 Because it's a DIRECTED weighted graph, 
 
