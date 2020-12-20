@@ -32,7 +32,6 @@ Every Agent has a speed of its own- which effect how many pokemons he'll be able
 ![level17](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level17.PNG)
 
 ## Level 14!
-
 ![level_14](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level14.PNG)
 
 ## Level 8!
@@ -54,12 +53,6 @@ to show that they're on an edge with a direction:
 A YELLOW-ISH-ORANGE Pokemon is on an edge which its DESTs' nodes' key is GREATER than its SRC's nodes' key.
 
 A GREEN Pokemon- is on an edge which its SRCs' nodes' key is GREATER than its DEST's nodes' key.
-
-Our main Strategy (for the agents to catch pokemons):
-![main_strategy](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/main_strategy.PNG)
-
-Sort the pokemons:
-![sort_pokemons](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/sort-pokemons.PNG)
 
 Find us at GitHub: ShaCode256@ Dvir-Segal@
 
