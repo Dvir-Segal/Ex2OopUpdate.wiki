@@ -1,3 +1,10 @@
+# Don't miss our rich javaDoc documents!! In this projects DOCS directory.
+
+![java_doc1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javaDoc2.PNG)
+
+![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javaDoc1.PNG)
+ 
+
 **This project's weighted directed graph functions include:**
 
 * save()- Saving the graph into a file
