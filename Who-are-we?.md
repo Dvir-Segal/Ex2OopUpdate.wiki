@@ -1,1 +1,1 @@
-Two Computer Science students
+Two Computer Science students in Ariel Univesity.
