@@ -1,5 +1,3 @@
-#How to use? | Download and open the project
-
 ## Download the code to your PC:
 ![dowbload_the_code](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/download_the_code.PNG)
 
