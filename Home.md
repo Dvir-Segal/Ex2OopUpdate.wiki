@@ -3,6 +3,7 @@ B.S.D
 Welcome to the Ex2OOP wiki!
 
 ## OPEN SOURCE
+## WRITTEN IN JAVA
 
 # Catch 'Em All! catch pokemons ' AUTOMATED GAME' / Weighted and Directed Graph Model - 12/2020 
 
