@@ -1,5 +1,17 @@
-## **How to use?**
-Download the code and put it where you can access it. You can start creating a graph by the command WGraph_DS g = new Wgraph_DS <> (); Then add nodes using the g.addNode (new NodeInfo (your desired new node key)) command.
+# **How to use?**
+
+You can start creating a graph by the command DWGraph_DS g = new DWgraph_DS <> (); 
+Then add nodes using the g.addNode (new NodeData()) command.
 Continue as you wish. The project is full of descriptions about the functions and their use.
 
-#might add pictures how it should look in a directory
+## Some examples how to create a graph and use it,
+## are in the tests. 
+## Here you can see how to create a new graph, create new nodes AND connect them in the graph
+## (create an edge between them):
+
+![Running Tests1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_DSTest.PNG)
+
+## Here you can see how to use one of the graph algorithms-
+
+![Running Tests2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_AlgoTest.PNG)
+
