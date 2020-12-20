@@ -14,32 +14,28 @@ If you needed a quick reminder, here is a description by a friend, Wikipedia
 Our project makes it available to create graphs like this, for all purposes, for you to use, with some useful functions.
 
 ##What Can I use this for?
-Just an idea- you can start base a Waze maze with this!
+Just an idea- you can build a pokemon catching game!
 
 ## Let's take a brief look inside-
 ## Pictures to help and visualize how it's going:
 
-Creating a graph:
-![Creating a graph](https://github.com/shaCode256/ex1/blob/main/readMePictures/create%20a%20graph.png)
+Deep Copy method of the graph:
+![copy_method](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/copy_method.PNG)
 
-Creating Nodes:
-![Creating Nodes](https://github.com/shaCode256/ex1/blob/main/readMePictures/createNodes.png)
+Creating a graph and nodes (part of a test):
+![Test_graph](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_DSTest.PNG)
 
-Running Tests0: **Update- the new ver. is with time stamps**
-![Running Tests0](https://github.com/shaCode256/ex1/blob/main/readMePictures/testing%20with%20time.png)
+Another test for the DWGraph:
+![Running Tests0](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_DS.PNG)
 
 Running Tests1:
 ![Running Tests1](https://github.com/shaCode256/ex1/blob/main/readMePictures/runTheTests.png)
 
-!Running Tests2:
-![Running Tests2](https://github.com/shaCode256/ex1/blob/main/readMePictures/RunTheTests2.png)
-
-GraphAlgo: (rithms, da ;) )
-![GraphAlgo(rithms)](https://github.com/shaCode256/ex1/blob/main/readMePictures/Graph_Algo.png)
+GraphAlgoTest:
+![GraphAlgoTest](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_AlgoTest.PNG)
 
 The HashMap of the graph strcture:
-![HashMap- Graph structure](https://github.com/shaCode256/ex1/blob/main/readMePictures/HashMap%20graph%20structure.png)
-
+![HashMap- Graph structure](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/hashmap_startucrue.PNG)
 
 Find us at GitHub: ShaCode256@ Dvir-Segal@
 
