@@ -30,3 +30,9 @@ Quick reminder: you have some rich javadocs, about everything, in the docs direc
 
 ## MyFrame class- helps with the GUI of the game, we're using JFframes
 ![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/GameClient/class%20myFrame.PNG)
+
+# What helps us with the graphics?
+## classes from https://github.com/simon-pikalov/Ariel_OOP_2020/tree/master/Assignments/Ex2/src/gameClient
+
+# Brought in util package:
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/util/package%20%20util.PNG)
