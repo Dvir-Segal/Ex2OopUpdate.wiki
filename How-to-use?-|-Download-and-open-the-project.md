@@ -12,6 +12,9 @@
 
 ![open_intellij2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/open2.png)
 
+## Make sure you insert all of the jars libraries into your IDEs path:
+![libs](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/libsUsed.PNG)
+
 ## Run EX2!
 ![Run_Ex2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/openRunEx2.png)
 
@@ -21,7 +24,7 @@
 
 
 **********************************************************************
-## You might need to Build the project.
+## You also need, at first, to Build the project in your workplace.
 Here are some useful links, IntelliJ guides:
 * https://www.jetbrains.com/help/idea/compiling-applications.html
 * https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html
