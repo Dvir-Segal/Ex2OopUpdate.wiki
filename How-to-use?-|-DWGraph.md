@@ -13,5 +13,5 @@ Continue as you wish. The project is full of descriptions about the functions an
 
 ## Here you can see how to use one of the graph algorithms-
 
-![Running Tests2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_AlgoTest.PNG)
+![Running Tests2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Graph_Algo_Use.PNG
 
