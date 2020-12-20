@@ -1,46 +1,58 @@
-BSD
+B.S.D
 
 Welcome to the Ex2OOP wiki!
 
-# Project - Weighted and Directed graph model - 12/2020 
+#OPEN SOURCE
 
-## What is this project, weighted and directed graph, all about?
+# Catch 'Em All! catch pokemons ' AUTOMATED GAME' / Weighted and Directed Graph Model - 12/2020 
 
-The project implements a Weighted and Directed graph model, using data structures including HashMaps to represent the nodes and neighborhood relationships between them.
+## What is this project, CATCH 'EM ALL- POKEMONS | WEIGHTED AND DIRECTED GRAPH, all about?
 
-##So.. what is a weighted and directed graph?
-If you needed a quick reminder, here is a description by a friend, Wikipedia
+The project implements an automated game of catching Pokemons, going around and having fun, 
+just resting on some nodes of a Weighted and Directed graph model, with our Agents.
+You can happily watch our agents try to catch the pokemons, 
+when they need to earn the most points,
+By catching the most valueble pokemons.
 
-![WhatsThisGraph](https://github.com/shaCode256/ex2_Oop/blob/main/Capture.PNG)
+## Features 24 DIFFERENT levels! with RAISING DIFFICULITY.
 
-Our project makes it available to create graphs like this, for all purposes, for you to use, with some useful functions.
+Each Pokemon has a value- which effects how much points will it give to the Agent that will catch him.
 
-##What Can I use this for?
-Just an idea- you can start base a Waze maze with this!
+Every Agent has a speed of its own- which effect how many pokemons he'll be able to catch in the time remaining of the game.
+
+#Welcome! Let the fun begin!
+
+![WelcomeScreen](https://github.com/shaCode256/ex2_Oop/blob/main/Capture.PNG)
 
 ## Let's take a brief look inside-
-## Pictures to help and visualize how it's going:
 
-Creating a graph:
-![Creating a graph](https://github.com/shaCode256/ex1/blob/main/readMePictures/create%20a%20graph.png)
-
-Creating Nodes:
-![Creating Nodes](https://github.com/shaCode256/ex1/blob/main/readMePictures/createNodes.png)
-
-Running Tests0: **Update- the new ver. is with time stamps**
-![Running Tests0](https://github.com/shaCode256/ex1/blob/main/readMePictures/testing%20with%20time.png)
-
-Running Tests1:
-![Running Tests1](https://github.com/shaCode256/ex1/blob/main/readMePictures/runTheTests.png)
+## Level 14!
 
 !Running Tests2:
 ![Running Tests2](https://github.com/shaCode256/ex1/blob/main/readMePictures/RunTheTests2.png)
 
-GraphAlgo: (rithms, da ;) )
+## Level 12!
 ![GraphAlgo(rithms)](https://github.com/shaCode256/ex1/blob/main/readMePictures/Graph_Algo.png)
 
 The HashMap of the graph strcture:
 ![HashMap- Graph structure](https://github.com/shaCode256/ex1/blob/main/readMePictures/HashMap%20graph%20structure.png)
+
+Because it's a DIRECTED weighted graph, 
+
+An edge between a node with key 3 to a node with key 8 is NOT
+the same edge between a node with key 8 to a node with key 3!
+
+## 3  --------- >    8        !=          8    -------->  3
+
+That's why
+
+## pokemons can have different colors-
+
+to show that they're on an edge with a direction:
+
+A YELLOW-ISH-ORANGE Pokemon is on an edge which its DESTs' nodes' key is GREATER than its SRC's nodes' key.
+
+A GREEN Pokemon- is on an edge which its SRCs' nodes' key is GREATER than its DEST's nodes' key.
 
 
 Find us at GitHub: ShaCode256@ Dvir-Segal@
