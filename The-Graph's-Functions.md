@@ -1,4 +1,5 @@
-# Don't miss our rich javaDoc documents!! In this projects DOCS directory.
+## Don't miss our rich javaDoc documents!! In this projects DOCS directory.
+## Has this graphs whole functions described.
 
 ![java_doc1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javaDoc2.PNG)
 
