@@ -34,6 +34,9 @@ Every Agent has a speed of its own- which effect how many pokemons he'll be able
 ## Level 14!
 ![level_14](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level14.PNG)
 
+Score Table:
+![score_table](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/score_table.PNG)
+
 ## Level 8!
 ![level_8](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Level8.PNG)
 
