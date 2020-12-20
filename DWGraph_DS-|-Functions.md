@@ -1,13 +1,6 @@
 ## Don't miss our rich javaDoc documents!! In this projects DOCS directory.
 ## Has this graphs whole functions described.
 
-#WAITING FOR UPDATED JAVADOC
-
-![java_doc1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javaDoc2.PNG)
-
-![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javaDoc1.PNG)
- 
-
 **This project's weighted directed graph functions include:**
 
 * save()- Saving the graph into a file
@@ -23,5 +16,62 @@
 * isConnected()- Checking the connectivity of the graph, is it a connected graph or not.
 * copy()- Deep copy of a graph
 
-Also, there are some RICH TESTS for you to test almost everything in there.
+##This graph is the "star" of the package API.
+![api](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20API.PNG)
+
+##Package API's hierarchy
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20hirarchy.PNG)
+
+## Functions:
+![java_doc1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/DWGraph_DS.PNG)
+
+Tests of this graph include:
+
+## DWGraph_DS test:
+![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/DWGraph_%20DS%20test.PNG)
+
+##Interface directed_weighted graph (of DWGraph_DS CLASS)
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/dw_directed_graph%20javadoc.PNG)
+
+## Interface of graph algo:
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/dw_graph_algo.PNG)
+
+## DWGraph_Algo- the graphs' algorithms class-
+![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/dw%20Grapg%20Algo.PNG)
+
+## DWGraph_Algo test:
+![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/AlgoTest.PNG)
+
+# The graph is build from nodes, a bunch of (potenial) Node_Datas:
+![java_doc2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/NodeData%20class.PNG)
+
+## Node datas' test:
+![a] (https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/NodeData%20test.PNG)
+
+# The graph may contain EDGES- which means two nodes are connected in a certain direction.
+We resemble it with:
+## Inteface edge_data (of EdgeData CLASS)
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/edge_data.PNG)
+
+## EdgeData CLASS
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/Edge%20Data.PNG)
+
+## edge_location interface
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/edge_location.PNG)
+
+## Edge Location CLASS-
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/Edge%20Location.PNG)
+
+##GeoLocation interface
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/geoLocation.PNG)
+
+## GeoLocation CLASS-
+resemble the location (x,y,z) in the 3D dimension of an edge, uses for the game
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/GeoLocation%20class.PNG)
+
+##GeoLocation test
+![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/GeoLocation%20Test.PNG)
+
+##
+ 
 Got any additions/ comments? We would love to hear. 
